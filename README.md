@@ -72,3 +72,4 @@ SafeAutoClicker/
    - *(On Android 13+, if Android says "Restricted setting" for a sideloaded APK: go to Settings → Apps → Safe Auto Clicker → tap the 3-dot menu top-right → **Allow restricted settings**, then re-enable Accessibility.)*
 4. *(Recommended)* Enable **Notifications** (for the quick Stop button) and set **Battery Optimization** to Unrestricted.
 5. Tap **Enable** on Single or Multi-Target Mode.
+"# SafeAutoClicker" 
