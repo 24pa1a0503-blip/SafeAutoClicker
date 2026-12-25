@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Safe Auto Clicker</string>
+    <string name="app_subtitle">Offline, ad-free tap &amp; swipe utility</string>
+    <string name="accessibility_service_description">Performs user-configured taps and swipes using Android gestures. Cannot read screen text, passwords, OTPs, or notifications, and has zero internet access.</string>
+
+    <string name="privacy_title">100% Offline &amp; Private</string>
+    <string name="privacy_body">No internet permission, no ads, no tracking, and window content reading is disabled at the OS level (cannot read OTPs, UPI, or messages).</string>
+
+    <string name="notice_title">Responsible Use Notice</string>
+    <string name="notice_body">Use only for accessibility or apps that allow automation. Do NOT use on ride-hailing apps (Rapido, Uber, Ola) or services whose terms forbid auto-clickers — they can permanently suspend your account.</string>
+
+    <string name="permissions_title">Setup Checklist</string>
+    <string name="perm_overlay">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required for floating targets and control bar</string>
+    <string name="perm_accessibility">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Required to perform touch gestures</string>
+    <string name="perm_notifications">Notifications (Optional)</string>
+    <string name="perm_notifications_desc">Shows live status and a one-tap Stop button</string>
+    <string name="perm_battery">Battery Optimization (Recommended)</string>
+    <string name="perm_battery_desc">Prevents Android from closing the service in background</string>
+
+    <string name="status_granted">Ready</string>
+    <string name="status_needed">Enable</string>
+
+    <string name="modes_title">Start Clicking Mode</string>
+    <string name="single_mode_title">Single Target Mode</string>
+    <string name="single_mode_desc">One draggable crosshair target with configurable interval, hold duration, and stop limit.</string>
+    <string name="multi_mode_title">Multi-Target Sequence Mode</string>
+    <string name="multi_mode_desc">Multiple numbered tap and swipe steps with per-step delays, durations, and loop controls.</string>
+    <string name="btn_enable">Enable</string>
+    <string name="btn_disable">Stop Overlay</string>
+
+    <string name="profiles_title">Saved Configurations</string>
+    <string name="btn_import">Import JSON</string>
+    <string name="profiles_empty">No saved profiles yet. Save one from the floating Settings button while configuring targets.</string>
+
+    <string name="settings_title">Global Defaults &amp; Safety</string>
+    <string name="setting_interval">Default Interval (ms, min 50)</string>
+    <string name="setting_hold">Default Tap Hold (ms, 10–5000)</string>
+    <string name="setting_swipe">Default Swipe Duration (ms, 100–5000)</string>
+    <string name="setting_target_size">Target Marker Size</string>
+    <string name="setting_opacity">Target Opacity</string>
+    <string name="setting_volume_stop">Volume Down Emergency Stop</string>
+    <string name="setting_volume_stop_desc">Press Volume Down while clicking to stop immediately</string>
+    <string name="btn_save_defaults">Save Defaults</string>
+    <string name="btn_how_to_use">How to Use</string>
+
+    <string name="notif_channel_name">Auto Clicker Controls</string>
+    <string name="notif_channel_desc">Shows running status and a quick Stop button</string>
+    <string name="notif_running_title">Safe Auto Clicker is running</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="help_title">How to Use</string>
+    <string name="help_body">1. Enable Overlay and Accessibility permissions above.\n\n2. Tap Enable on Single or Multi-Target Mode.\n\n3. Drag target markers to where you want taps or swipes.\n\n4. Tap a marker number (while paused) to edit its exact delay, hold/swipe duration, or coordinates.\n\n5. Use the floating bar:\n   • Play / Pause: start or stop clicking\n   • + Tap: add a tap marker (Multi mode)\n   • + Swipe: add a start→end swipe (Multi mode)\n   • − : remove the last step\n   • Eye: hide or show targets (targets automatically become click-through while running)\n   • Gear: edit intervals, repeat count, duration, or save a profile\n   • × : close the overlay\n\n6. Emergency Stop: tap Pause, pull down the notification and tap Stop, or press Volume Down (if enabled).</string>
+
+    <string name="accessibility_dialog_msg">In Android Settings, tap \"Safe Auto Clicker\" and turn it ON.\n\nThis app has window-content reading disabled at the OS level, so it cannot read your screen, passwords, or OTPs.</string>
+    <string name="error_enable_permissions">Please enable Overlay and Accessibility permissions first.</string>
+    <string name="error_service_not_ready">Accessibility service is starting. Wait a moment or toggle it OFF and ON in Settings.</string>
+</resources>

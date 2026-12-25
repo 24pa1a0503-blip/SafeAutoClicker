@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0F1419</color>
+    <color name="bg_card">#1A2129</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="divider_color">#2D3748</color>
+
+    <color name="status_ok_bg">#123020</color>
+    <color name="status_warn_bg">#38290A</color>
+
+    <color name="notice_bg">#2E1B0E</color>
+    <color name="notice_stroke">#9A3412</color>
+    <color name="notice_text">#FDBA74</color>
+
+    <color name="privacy_bg">#0C291E</color>
+    <color name="privacy_stroke">#059669</color>
+    <color name="privacy_text">#6EE7B7</color>
+</resources>
